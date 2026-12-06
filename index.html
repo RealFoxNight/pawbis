@@ -1,1 +1,180 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Pawbis — creative, secure, limitless"><title>Pawbis</title><link rel="stylesheet" href="/styles.css"></head><body><canvas id="snow"></canvas><div class="app"><nav><div class="container" style="display:flex;align-items:center;justify-content:space-between"><div class="brand">paw<span>bis</span></div><div class="navlinks"><button data-scroll="home" data-i18n="navHome"></button><button data-scroll="shop" data-i18n="navShop"></button><button data-scroll="about" data-i18n="navAbout"></button><button id="adminBtn" data-i18n="admin"></button></div><div style="display:flex;gap:8px;align-items:center"><select id="lang" class="lang" aria-label="Language"><option value="fa">فارسی</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="tr">Türkçe</option><option value="ru">Русский</option></select><button id="openAuth" class="btn" data-i18n="login"></button><button id="openRegister" class="btn primary" data-i18n="register"></button></div></div></nav><main id="home"><div class="container hero"><div><div class="eyebrow" data-i18n="heroEy"></div><h1><span class="gradient" data-i18n="heroTitle"></span></h1><p data-i18n="heroText"></p><div class="actions"><button class="btn primary" data-scroll="services" data-i18n="explore"></button><button class="btn" id="accountBtn" data-i18n="account"></button></div></div><div class="hero-card"><div class="orb">✦</div><div class="statrow"><div class="stat"><b>6</b><small>Languages</small></div><div class="stat"><b>∞</b><small>Ideas</small></div><div class="stat"><b>24/7</b><small>Platform</small></div></div></div></div></main><section id="services"><div class="container"><div class="sectionhead"><div><h2 data-i18n="services"></h2><p data-i18n="servicesText"></p></div></div><div class="grid"><article class="card"><div class="icon">🎬</div><h3 data-i18n="video"></h3><p data-i18n="videoText"></p></article><article class="card"><div class="icon">🔐</div><h3 data-i18n="cyber"></h3><p data-i18n="cyberText"></p></article><article class="card"><div class="icon">🎮</div><h3 data-i18n="games"></h3><p data-i18n="gamesText"></p></article></div></div></section><section id="shop"><div class="container"><div class="sectionhead"><div><h2 data-i18n="shop"></h2><p data-i18n="shopText"></p></div></div><div class="grid"><article class="card"><span class="tag" data-i18n="soon"></span><h3>Pawbis Digital Pack</h3><div class="price">—</div><p>Digital products, downloads and future checkout will appear here.</p></article><article class="card"><span class="tag" data-i18n="soon"></span><h3>Creative Assets</h3><div class="price">—</div><p>Assets, templates and other creative releases.</p></article><article class="card"><span class="tag" data-i18n="soon"></span><h3>Community Items</h3><div class="price">—</div><p>Future community products and memberships.</p></article></div></div></section><section id="about"><div class="container"><div class="card"><h2 data-i18n="about"></h2><p data-i18n="aboutText"></p></div></div></section><section id="admin" class="hidden"><div class="container dashboard"><div class="sectionhead"><div><h2 data-i18n="dashboard"></h2><p data-i18n="ownerOnly"></p></div><button id="signOut" class="btn" data-i18n="signOut"></button></div><div class="dashgrid"><aside class="card sidebar"><button class="sidebtn active" data-i18n="dashboard"></button><button class="sidebtn" data-i18n="users"></button><button class="sidebtn" data-i18n="products"></button><button class="sidebtn" data-i18n="orders"></button><button class="sidebtn" data-i18n="content"></button><button class="sidebtn" data-i18n="translations"></button><button class="sidebtn" data-i18n="analytics"></button><button class="sidebtn" data-i18n="notifications"></button><button class="sidebtn" data-i18n="settings"></button></aside><div class="card"><h3>Owner control center</h3><p class="muted">The owner will be the only role allowed to change site-wide information. Staff/admin accounts can be granted operational access without access to owner-only settings.</p><table class="table"><tr><th>Module</th><th>Status</th></tr><tr><td>Users & authentication</td><td>Ready for backend</td></tr><tr><td>Products & orders</td><td>Prepared</td></tr><tr><td>Translations</td><td>6 languages</td></tr><tr><td>Payments</td><td>Planned</td></tr></table></div></div></div></section><footer><div class="container">© Pawbis — Creative · Secure · Limitless</div></footer></div><div id="auth" class="modal hidden"><div class="modalbox"><div class="modalhead"><h2 id="authTitle"></h2><button id="closeModal" class="iconbtn">✕</button></div><div class="notice" data-i18n="demo"></div><form id="authForm" class="form"><input id="username" class="input hidden" data-i18n="username" placeholder="Username"><input id="email" required type="email" class="input" placeholder="Email"><input id="password" required type="password" class="input" placeholder="Password"><button id="authSubmit" class="btn primary" type="submit"></button></form></div></div><script src="/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Pawbis — download Pawbis Launcher and Pawbis Client.">
+  <title>Pawbis — Downloads</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="app">
+    <nav>
+      <div class="container navinner">
+        <button class="brand" data-scroll="home" aria-label="Pawbis">paw<span>bis</span></button>
+        <div class="navlinks">
+          <button data-scroll="home" data-i18n="navHome"></button>
+          <button data-scroll="downloads" data-i18n="navDownloads"></button>
+          <button data-scroll="about" data-i18n="navAbout"></button>
+          <button id="adminBtn" class="hidden" data-i18n="admin"></button>
+        </div>
+        <div class="navactions">
+          <select id="lang" class="lang" aria-label="Language">
+            <option value="fa">فارسی</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="fr">Français</option>
+            <option value="tr">Türkçe</option>
+            <option value="ru">Русский</option>
+          </select>
+          <button id="openAuth" class="btn" data-i18n="login"></button>
+          <button id="openRegister" class="btn primary" data-i18n="register"></button>
+          <button id="accountBtn" class="btn hidden"></button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="home">
+      <div class="container hero">
+        <div>
+          <div class="eyebrow" data-i18n="heroEy"></div>
+          <h1><span class="gradient" data-i18n="heroTitle"></span></h1>
+          <p data-i18n="heroText"></p>
+          <div class="actions">
+            <button class="btn primary" data-scroll="downloads" data-i18n="downloadNow"></button>
+            <button class="btn" id="heroAccount" data-i18n="account"></button>
+          </div>
+          <div class="trustline">
+            <span>✓</span> <span data-i18n="freeAccount"></span>
+            <span>✓</span> <span data-i18n="directReleases"></span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="orb">✦</div>
+          <div class="statrow">
+            <div class="stat"><b>2</b><small data-i18n="products"></small></div>
+            <div class="stat"><b>3</b><small data-i18n="releases"></small></div>
+            <div class="stat"><b>6</b><small data-i18n="languages"></small></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section id="downloads">
+      <div class="container">
+        <div class="sectionhead">
+          <div>
+            <div class="eyebrow" data-i18n="downloadsEy"></div>
+            <h2 data-i18n="downloadsTitle"></h2>
+            <p data-i18n="downloadsText"></p>
+          </div>
+        </div>
+
+        <div id="guestDownload" class="guest-card card">
+          <div>
+            <h3 data-i18n="loginToDownload"></h3>
+            <p data-i18n="loginToDownloadText"></p>
+          </div>
+          <div class="actions">
+            <button class="btn primary" id="downloadRegister" data-i18n="register"></button>
+            <button class="btn" id="downloadLogin" data-i18n="login"></button>
+          </div>
+        </div>
+
+        <div id="downloadGrid" class="downloadgrid hidden">
+          <article class="downloadcard card">
+            <div class="producticon">P</div>
+            <div class="productmeta">
+              <span class="tag" data-i18n="windows"></span>
+              <span class="tag" data-i18n="latest"></span>
+            </div>
+            <h3>Pawbis Launcher</h3>
+            <p data-i18n="launcherText"></p>
+            <div class="version">v0.19.7 · Windows</div>
+            <button class="btn primary downloadbtn" data-product="launcher" data-i18n="downloadLauncher"></button>
+          </article>
+
+          <article class="downloadcard card">
+            <div class="producticon">1.21</div>
+            <div class="productmeta">
+              <span class="tag">Minecraft 1.21.4</span>
+              <span class="tag" data-i18n="beta"></span>
+            </div>
+            <h3>Pawbis Client</h3>
+            <p data-i18n="client1214Text"></p>
+            <div class="version">v0.1.7-beta · 1.21.4</div>
+            <button class="btn primary downloadbtn" data-product="client-1.21.4" data-i18n="downloadClient"></button>
+          </article>
+
+          <article class="downloadcard card">
+            <div class="producticon">1.8</div>
+            <div class="productmeta">
+              <span class="tag">Minecraft 1.8.9</span>
+              <span class="tag" data-i18n="beta"></span>
+            </div>
+            <h3>Pawbis Client</h3>
+            <p data-i18n="client189Text"></p>
+            <div class="version">v0.1.7-beta · 1.8.9</div>
+            <button class="btn primary downloadbtn" data-product="client-1.8.9" data-i18n="downloadClient"></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="card aboutcard">
+          <div>
+            <div class="eyebrow" data-i18n="aboutEy"></div>
+            <h2 data-i18n="about"></h2>
+          </div>
+          <p data-i18n="aboutText"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin" class="hidden">
+      <div class="container dashboard">
+        <div class="sectionhead">
+          <div>
+            <h2 data-i18n="dashboard"></h2>
+            <p data-i18n="ownerOnly"></p>
+          </div>
+          <button id="signOutAdmin" class="btn" data-i18n="signOut"></button>
+        </div>
+        <div class="card">
+          <h3 data-i18n="adminReady"></h3>
+          <p class="muted" data-i18n="adminReadyText"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">© Pawbis — <span data-i18n="footer"></span></div>
+    </footer>
+  </div>
+
+  <div id="auth" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modalbox">
+      <div class="modalhead">
+        <div>
+          <div class="eyebrow">PAWBIS</div>
+          <h2 id="authTitle"></h2>
+        </div>
+        <button id="closeModal" class="iconbtn" aria-label="Close">✕</button>
+      </div>
+      <div id="authNotice" class="notice hidden"></div>
+      <form id="authForm" class="form">
+        <input id="username" required minlength="2" maxlength="32" class="input" autocomplete="username" data-i18n-placeholder="username" placeholder="Username">
+        <input id="email" type="email" maxlength="160" class="input" autocomplete="email" data-i18n-placeholder="email" placeholder="Email">
+        <input id="password" required minlength="10" class="input" autocomplete="current-password" data-i18n-placeholder="password" placeholder="Password">
+        <button id="authSubmit" class="btn primary" type="submit"></button>
+      </form>
+      <button id="switchAuth" class="switchlink"></button>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
